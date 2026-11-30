@@ -1,0 +1,43 @@
+/* Simple, print-friendly styling similar to the reference output */ body { margin: 0;
+padding:	30px 16px; background:
+#ffffff;	color:
+#111111;
+font-family: "Times New Roman", Times, serif; font-size: 16px;
+line-height: 1.5; }
+.page { max-width: 850px; margin: 0 auto;
+padding: 20px 28px; }
+nav { margin-bottom: 28px;
+}
+a { color: #111111;
+text-decoration: underline;
+}
+h1 {
+font-size: 28px; margin-top: 22px; margin-bottom: 10px;
+}
+h2 {
+font-size: 21px; margin-top: 18px; margin-bottom: 8px;
+}
+p {
+ 
+margin: 8px 0;
+}
+ul {
+margin-top: 6px; padding-left:
+38px;
+}
+hr { border:
+0;
+border-top: 1px solid #555; margin: 42px 0;
+}
+footer {
+margin-top: 45px; border-top: 1px solid #aaa; padding-top: 10px; font-size: 14px;
+}
+@media print
+{ body { padding: 0;
+}
+.page {
+max-width: none; padding: 12mm;
+}
+a {
+color: #111;
+} }
